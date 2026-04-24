@@ -12,7 +12,7 @@ class IsProjectParticipant(permissions.BasePermission):
 
 
 class TaskPermission(permissions.BasePermission):
-    """Гибкие права для задач согласно ТЗ."""
+    """Гибкие права для задач""
 
     def has_object_permission(self, request, view, obj):
         user = request.user
