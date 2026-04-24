@@ -1,0 +1,83 @@
+# ==========================================
+# PYTHON & ВИРТУАЛЬНОЕ ОКРУЖЕНИЕ
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+*.egg
+*.pyc
+*.pyo
+
+.venv/
+venv/
+ENV/
+env/
+venv.bak/
+
+# ==========================================
+# DJANGO & БАЗА ДАННЫХ
+# ==========================================
+*.log
+*.pot
+*.db
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static/
+django_migrations_backup/
+dump.rdb
+
+# ==========================================
+# ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ & СЕКРЕТЫ
+# ==========================================
+.env
+.env.*
+!.env.example
+secret_key.txt
+*.pem
+*.key
+credentials.json
+
+# ==========================================
+# IDE & РЕДАКТОРЫ
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ==========================================
+# ОС & ВРЕМЕННЫЕ ФАЙЛЫ
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# ТЕСТЫ & ПОКРЫТИЕ (ОПЦИОНАЛЬНО)
+# ==========================================
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.pytest_cache/
